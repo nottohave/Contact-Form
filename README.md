@@ -1,6 +1,7 @@
 # Frontend Mentor - Contact form solution
 
-This is a solution to the [Contact form challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/contact-form--G-hYlqKJj). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+- Hi, I have completed the challenge [Contact form challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/contact-form--G-hYlqKJj). I would love to hear your feedback for improvement. The user should be able to fill out the form and submit it. This website can be viewed under mobile tablet and desktop screen. I am aware that validation can be a little different (i.e it checks from the first name to be filled first and not the entire form). But I thought that does not matter because it still checks each input to be filled or not. I took a lot of time to build this so hopefully your feedback is considered as well. Thank you.
+
 
 ## Table of contents
 
@@ -11,7 +12,6 @@ This is a solution to the [Contact form challenge on Frontend Mentor](https://ww
 - [My process](#my-process)
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
-  - [Continued development](#continued-development)
   - [Useful resources](#useful-resources)
   - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
@@ -44,7 +44,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [Add solution URL here](https://github.com/nottohave/Contact-Form)
-- Live Site URL: [Add live site URL here](https://nottohave.github.io/contact-form)
+- Live Site URL: [Add live site URL here](https://nottohave.github.io/Contact-Form/)
 
 ## My process
 
@@ -58,9 +58,6 @@ Users should be able to:
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
-
-To see how you can add code snippets, see below:
 
 ```html
   <label for="first-name">First Name</label>
@@ -136,6 +133,10 @@ const radio = document.getElementById("optA");
 
 
 ```
+
+### AI Collaboration (#ai-collaboration)
+
+I don't use AI tool for this project. Just the usual google search is enough.
 
 ### Useful resources
 
