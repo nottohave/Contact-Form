@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Contact form</title>
+
+</head>
+<body>
+<header></header>
+  <div id="message-success">
+    <section class="message-sent">
+      <img src="./assets/images/icon-success-check.svg" alt="icon-success-check"> 
+      <p class="message-p">Message Sent!</p>
+    </section>
+    <p class="message-p2">Thanks for completing the form. We'll be in touch soon!</p>
+  </div>
+  <main>
+    <section class="contact-us"> Contact Us</section>
+    <section class="name">  
+    <!-- Validate regex for name -->
+      <section class="first-name">
+        <form id="form">
+        
+          <label for="first-name">First Name *</label>
+          <input type="text" class="name-value" name="first_name" required>
+          <div class="errormessage-firstname">This field is required</div>
+        </form>  
+      </section>
+
+      <section class="last-name">
+        <form id="lastnameForm">
+
+          <label for="last-name">Last Name *</label>
+          <input type="text" class="lastname-value" name="last_name" required>
+          <span class="errormessage-lastname">This field is required</span>
+        </form>
+      </section>
+    </section>
+
+<!-- validate regex for email -->
+    <section class="email">
+      <form id="emailForm">
+        <label for="email address">Email Address *</label>
+        <input type="text" name="email" class="emailInput" required>
+        <span class="error-email-message">
+          Please enter a valid email address
+        </span>
+
+      </form>
+
+    </section>
+
+<!-- listen for query radio input -->
+    <section class="query-type">
+    <fieldset>
+      <legend>Query Type *</legend>
+        <section class="general">
+          <input type="radio" name="general_enquiry" id="general-enquiry" required>
+          <label for="general enquiry">General Enquiry</label>
+        </section>
+        <section class="support">
+          <input type="radio" name="support_request" id="support-request" required>
+          <label for="support request">Support Request</label>
+        </section>
+    </fieldset>
+      <span class="errormessage-query">
+        Please select a query type
+      </span>
+    </section>
+
+    <!-- validate message and/vs empty message -->
+    <section class="message-section">
+      <form id="messageForm">
+        <label for="message">Message *</label>
+        <textarea name="message" id="message" ></textarea>
+        <span class="errormessage-message">This field is required</span>
+      </form>
+    </section>
+
+    <!-- validate consent checkbox -->
+    <section class="consent">
+      <input type="checkbox" name="consent" id="consent" required>
+      <label for="consent">I consent to being contacted by the team *</label>
+      <span class="errormessage-consent">
+        To submit this form, please consent to being contacted
+       </span>
+    </section>
+
+    <button class="submit">Submit</button>
+
+  </main>
+
+
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">nottohave</a>.
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
