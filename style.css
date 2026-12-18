@@ -1,0 +1,236 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Karla";
+    src: url(./assets/fonts/Karla-VariableFont_wght.ttf);
+}
+
+:root {
+/* ### Primary */
+
+ --green-200: hsl(148, 38%, 91%);
+ --green-600: hsl(169, 82%, 27%);
+ --red: hsl(0, 66%, 54%);
+
+/* ### Neutral */
+
+ --white: hsl(0, 0%, 100%);
+ --grey-500: hsl(186, 15%, 59%);
+ --grey-900: hsl(187, 24%, 22%);
+
+}
+
+
+@media screen and (min-width: 320px) {
+    .errormessage-firstname {
+        display: none;
+    }
+
+    .errormessage-lastname {
+        display: none;
+    }
+
+    .error-email-message {
+        display:none;
+    }
+
+    .errormessage-query {
+        display: none;
+    }
+
+    .errormessage-message {
+        display: none;
+    }
+
+    .errormessage-consent {
+        display: none;
+    }
+
+    #message-success {
+        display: flex;
+        width: 20.44em;
+        height: 8.19em;
+        background-color: var(--grey-900);
+        color: var(--white);
+        padding: 1.5em;
+        border-radius: 12px;
+        flex-direction: column;
+    }
+
+    .message-sent {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+        margin-bottom: 10px;
+        align-items: center;
+    }
+
+    .message-p {font-weight: 600; font-size: 1.125rem; line-height: 150%; }
+    .message-p2 {font-weight: 400; font-size: 1rem; line-height: 150%;}
+
+    body {
+        font-family: "Karla";
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        gap: 8px;
+        flex-direction: column;
+        background-color: var(--green-200);
+        color: var(var(--grey-900));
+    }
+
+    main {
+        background-color: var(--white);
+        display: flex;
+        padding: 1.5em;
+        flex-direction: column;
+        gap: 2.5em;
+        border-radius: 1em;
+        width: 21.44em;
+    }
+
+    .contact-us {
+        font-weight: 600;
+        font-size: 2rem;
+        line-height: 100%;
+        letter-spacing: -1px;
+    }
+
+    .name {
+        display: flex;
+        flex-direction: column;
+        gap: 2.5em;
+    }
+
+    #form, #lastnameForm, #emailForm, #messageForm {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 8px;
+    }
+
+    #form label,
+    #lastnameForm label,
+    #emailForm label,
+    #messageForm label,
+    .consent label {
+        font-size: 1rem;
+    }
+
+    .name-value,
+    .lastname-value,
+    .emailInput,
+    .general,
+    .support, 
+    #message {
+        font-size: 1.125rem;
+        padding: .75em 1.5em;
+        border-radius: 8px;
+        border: 1px solid var(--grey-500);
+        background-color: var(--white);
+    }
+
+    .last-name {
+        display: flex;
+    }
+
+    fieldset {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    legend {
+        font-size: 1rem;
+        margin-bottom: 10px;
+    }
+
+    .general, .support, .consent {
+        display: flex;
+        flex-direction: row;
+        gap: 0.75em;
+    }
+
+    #message {
+        height: 15em;
+    }
+
+    #consent {height: 30px; width: 30px;}
+
+    .submit {
+        height: 3.69em;
+        background-color: var(--green-600);
+        color: var(--white);
+        border-radius: 8px;
+        border: none;
+        font-size: 1.125rem;
+        font-weight: 600;
+        line-height: 150%;
+    }
+
+    .incorrect {
+        border: 2px solid red;
+    }
+
+    .name-value, .lastname-value,
+    .emailInput, #general-enquiry, 
+    #support-request, #message, .submit {
+        cursor: pointer;
+    }
+
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+}
+
+@media screen and (min-width: 768px) {
+
+    #message-success {
+        width: 28.125em;
+        height: 6.69em;
+    }
+
+    main {
+        width: 43.125em;
+    }
+
+    .name {
+        flex-direction: row;
+    }
+
+    fieldset {
+        flex-direction: row;
+    }
+
+    .general, .support {
+        width: 16em;
+    }
+
+    #message {
+        height: 6.75em;
+    }
+
+    .consent {align-items: center;}
+    #consent {width: 24px; height: 24px}
+    .submit {
+        padding: 1em 2.5em;
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    main {
+        width: 46em;
+    }
+
+    #name-value {width: 17em;}
+    .lastname-value {width: 17em}
+
+    .general, .support {width: 18.75em}
+}
+
+
+
