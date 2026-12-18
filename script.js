@@ -134,15 +134,18 @@ const handleClick = (e) => {
     if (data.first_name === "") {
         errorName.style.display = "flex";
         firstname.classList.add("incorrect");
-        errorName.style.color = "var(--red)"
+        errorName.style.color = "var(--red)";
+        errorName.setAttribute("aria-describedby", "first-name")
     } else if (data_lastname === "") {
         errorLastname.style.display = "flex";
         lastnameValue.classList.add("incorrect");
-        errorLastname.style.color = "var(--red)"
+        errorLastname.style.color = "var(--red)";
+        errorLastname.setAttribute("aria-describedby", "last-name")
     } else if (data_email === "") {
         errorEmailMessage.style.display = "flex";
         emailInput.classList.add("incorrect");
-        errorEmailMessage.style.color = "red"
+        errorEmailMessage.style.color = "red";
+        errorEmailMessage.setAttribute("aria-describedby", "email")
     } else if (!generalEnquiry.checked && !supportRequest.checked) {
         errorMessageQuery.style.display = "flex";
         errorMessageQuery.style.color = "red";
@@ -150,10 +153,12 @@ const handleClick = (e) => {
         errorMessage.style.display = "flex";
         errorMessage.style.color = "red";
         message.classList.add("incorrect");
+        errorMessage.setAttribute("aria-describedby", "message")
     } else if (!consent.checked) {
         consentErrorMessage.style.display = "flex";
-        consentErrorMessage.style.color = "red"
-        consent.classList.add("incorrect")
+        consentErrorMessage.style.color = "red";
+        consent.classList.add("incorrect");
+        consentErrorMessage.setAttribute("aria-describedby", "consent");
     }     else if (validateName(data_name) && validateName(data_lastname) 
     && validateEmail(data_email) && generalEnquiry.checked || 
     supportRequest.checked && validateMessage(data_message) && consent.checked) {

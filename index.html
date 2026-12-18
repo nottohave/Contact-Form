@@ -11,7 +11,7 @@
 </head>
 <body>
 <header></header>
-  <div id="message-success">
+  <div id="message-success" role="status">
     <section class="message-sent">
       <img src="./assets/images/icon-success-check.svg" alt="icon-success-check"> 
       <p class="message-p">Message Sent!</p>
@@ -25,7 +25,7 @@
         <form id="form">
         
           <label for="first-name">First Name *</label>
-          <input type="text" class="name-value" name="first_name" required>
+          <input type="text" class="name-value" id="first-name" name="first_name" required>
           <div class="errormessage-firstname">This field is required</div>
         </form>  
       </section>
@@ -34,7 +34,7 @@
         <form id="lastnameForm">
 
           <label for="last-name">Last Name *</label>
-          <input type="text" class="lastname-value" name="last_name" required>
+          <input type="text" class="lastname-value" id="last-name" name="last_name" required>
           <span class="errormessage-lastname">This field is required</span>
         </form>
       </section>
@@ -43,7 +43,7 @@
     <section class="email">
       <form id="emailForm">
         <label for="email address">Email Address *</label>
-        <input type="text" name="email" class="emailInput" required>
+        <input type="text" id="email" name="email" class="emailInput" required>
         <span class="error-email-message">
           Please enter a valid email address
         </span>
@@ -56,12 +56,12 @@
     <fieldset>
       <legend>Query Type *</legend>
         <section class="general">
-          <input type="radio" name="general_enquiry" id="general-enquiry" required>
-          <label for="general enquiry">General Enquiry</label>
+          <input type="radio" name="query_type" id="general-enquiry" required>
+          <label for="query_type">General Enquiry</label>
         </section>
         <section class="support">
-          <input type="radio" name="support_request" id="support-request" required>
-          <label for="support request">Support Request</label>
+          <input type="radio" name="query_type" id="support-request" required>
+          <label for="query_type">Support Request</label>
         </section>
     </fieldset>
       <span class="errormessage-query">

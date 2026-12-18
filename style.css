@@ -81,7 +81,7 @@
         gap: 8px;
         flex-direction: column;
         background-color: var(--green-200);
-        color: var(var(--grey-900));
+        color: var(--grey-900);
     }
 
     main {
@@ -91,7 +91,7 @@
         flex-direction: column;
         gap: 2.5em;
         border-radius: 1em;
-        width: 21.44em;
+        width: calc(100% - 2rem)    
     }
 
     .contact-us {
@@ -179,7 +179,7 @@
 
     .name-value, .lastname-value,
     .emailInput, #general-enquiry, 
-    #support-request, #message, .submit {
+    #support-request, #message, .submit:hover {
         cursor: pointer;
     }
 
