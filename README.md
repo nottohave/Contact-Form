@@ -72,9 +72,13 @@ Users should be able to:
 
 ```
 ```css
-.proud-of-this-css {
-  color: papayawhip;
-}
+    input[type="checkbox"]{
+        accent-color: var(--green-600); /* Changes the checked background and indeterminate color */
+        width: 1.15rem;
+        height: 1.15rem;
+        cursor: pointer;
+    }
+
 ```
 ```js
 // This is for first name

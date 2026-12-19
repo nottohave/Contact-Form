@@ -11,6 +11,9 @@ const emailInput = document.querySelector(".emailInput");
 const emailForm = document.getElementById("emailForm");
 const errorEmailMessage = document.querySelector(".error-email-message");
 const generalEnquiry = document.getElementById("general-enquiry");
+const general = document.querySelector(".general")
+const support = document.querySelector(".support")
+
 const supportRequest = document.getElementById("support-request");
 const errorMessageQuery = document.querySelector(".errormessage-query");
 const fieldset = document.querySelector("fieldset")
@@ -54,98 +57,40 @@ generalEnquiry.addEventListener("click", () => {
         generalEnquiry.checked = false;
 }})
 
-supportRequest.addEventListener("pointerdown", () => {
+support.addEventListener("pointerdown", () => {
     wasChecked = supportRequest.checked;
 })
 
-supportRequest.addEventListener("click", () => {
+support.addEventListener("click", () => {
     if (wasChecked) {
         supportRequest.checked = false;
     }
 })
 
-const handleSubmit = (e) => {
- e.preventDefault(e);
- const form = new FormData(e.target);
- const data1 = Object.fromEntries(form);
- const data1_value = data1.first_name;
- if (validateName(data1_value)) {
-    messageSuccess.style.display = "flex";
-    errorName.style.display = "none";
-    firstname.classList.remove("incorrect");
- } else {
-     messageSuccess.style.display = "none";
-    errorName.style.display = "flex";
-    firstname.classList.add("incorrect");
- }
-}
-
-const lastnameSubmit = (e) => {
-    e.preventDefault(e);
-    const form2 = new FormData(e.target);
-    const data2 = Object.fromEntries(form2);
-    const data2_value = data2.last_name;
-    if (validateName(data2_value)) {
-        messageSuccess.style.display = "flex";
-        errorLastname.style.display = "none";
-        lastnameValue.classList.remove("incorrect")
-    } else {
-        messageSuccess.style.display = "none";
-        errorLastname.style.display = "flex";
-        lastnameValue.classList.add("incorrect");
-    }
-}
-
-const emailSubmit = (e) => {
-    e.preventDefault(e);
-    const form3 = new FormData(e.target);
-    const data3 = Object.fromEntries(form3);
-    const data3_value = data3.email;
-    if (validateEmail(data3_value)) {
-        messageSuccess.style.display = "flex";
-        errorEmailMessage.style.display = "none";
-        emailInput.classList.remove("incorrect");
-    } else {
-        messageSuccess.style.display = "none";
-        errorEmailMessage.style.display = "flex";
-        emailInput.classList.add("incorrect");
-    }
-}
 
 const handleClick = (e) => {
     e.preventDefault(e);
     const formData = new FormData(formName);
     const data = Object.fromEntries(formData);
+
+    console.log(data.email)
     const data_name = data.first_name;
-
-    const lastnameData = new FormData(lastnameForm);
-    const lastname_data = Object.fromEntries(lastnameData);
-    const data_lastname = lastname_data.last_name;
-
-    // Write for email, button check list and consent true false
-    const emailData = new FormData(emailForm);
-    const email_data = Object.fromEntries(emailData);
-    const data_email = email_data.email;
-
-    const messageData = new FormData(messageForm);
-    const message_data = Object.fromEntries(messageData);
-    const data_message = message_data.message;
+    const data_lastname = data.last_name;
+    const data_email = data.email;
+    const data_message = data.message;
 
     if (data.first_name === "") {
         errorName.style.display = "flex";
         firstname.classList.add("incorrect");
         errorName.style.color = "var(--red)";
-        errorName.setAttribute("aria-describedby", "first-name")
     } else if (data_lastname === "") {
         errorLastname.style.display = "flex";
         lastnameValue.classList.add("incorrect");
         errorLastname.style.color = "var(--red)";
-        errorLastname.setAttribute("aria-describedby", "last-name")
     } else if (data_email === "") {
         errorEmailMessage.style.display = "flex";
         emailInput.classList.add("incorrect");
         errorEmailMessage.style.color = "red";
-        errorEmailMessage.setAttribute("aria-describedby", "email")
     } else if (!generalEnquiry.checked && !supportRequest.checked) {
         errorMessageQuery.style.display = "flex";
         errorMessageQuery.style.color = "red";
@@ -156,9 +101,9 @@ const handleClick = (e) => {
         errorMessage.setAttribute("aria-describedby", "message")
     } else if (!consent.checked) {
         consentErrorMessage.style.display = "flex";
-        consentErrorMessage.style.color = "red";
+        consentErrorMessage.style.color = "red"
         consent.classList.add("incorrect");
-        consentErrorMessage.setAttribute("aria-describedby", "consent");
+        consentErrorMessage.setAttribute("aria-describedby", "consent")
     }     else if (validateName(data_name) && validateName(data_lastname) 
     && validateEmail(data_email) && generalEnquiry.checked || 
     supportRequest.checked && validateMessage(data_message) && consent.checked) {
@@ -183,6 +128,3 @@ const handleClick = (e) => {
 }
 
 buttonSubmit.addEventListener("click", handleClick);
-formName.addEventListener("submit", handleSubmit);
-lastnameForm.addEventListener("submit", lastnameSubmit);
-emailForm.addEventListener("submit", emailSubmit);

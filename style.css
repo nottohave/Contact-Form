@@ -107,11 +107,11 @@
         gap: 2.5em;
     }
 
-    #form, #lastnameForm, #emailForm, #messageForm {
+    #form{
         display: flex;
         flex-direction: column;
         width: 100%;
-        gap: 8px;
+        gap: 2.5em;
     }
 
     #form label,
@@ -135,8 +135,13 @@
         background-color: var(--white);
     }
 
-    .last-name {
+    .first-name,
+    .last-name,
+    .email,
+    .message-section {
         display: flex;
+        flex-direction: column;
+        gap: 0.9rem;
     }
 
     fieldset {
@@ -158,6 +163,7 @@
 
     #message {
         height: 15em;
+        width: 18.44em;
     }
 
     #consent {height: 30px; width: 30px;}
@@ -183,6 +189,17 @@
         cursor: pointer;
     }
 
+    .submit:hover {
+        cursor: pointer;
+    }
+
+    input[type="checkbox"]{
+        accent-color: var(--green-600); /* Changes the checked background and indeterminate color */
+        width: 1.15rem;
+        height: 1.15rem;
+        cursor: pointer;
+    }
+
     .attribution { font-size: 0.6875rem; text-align: center; }
     .attribution a { color: hsl(228, 45%, 44%); }
 }
@@ -202,6 +219,10 @@
         flex-direction: row;
     }
 
+    .name-value, .last-name {
+        width: 17em;
+    }
+
     fieldset {
         flex-direction: row;
     }
@@ -212,6 +233,7 @@
 
     #message {
         height: 6.75em;
+        width: 35.125em;
     }
 
     .consent {align-items: center;}
