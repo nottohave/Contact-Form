@@ -13,7 +13,6 @@ const errorEmailMessage = document.querySelector(".error-email-message");
 const generalEnquiry = document.getElementById("general-enquiry");
 const general = document.querySelector(".general")
 const support = document.querySelector(".support")
-
 const supportRequest = document.getElementById("support-request");
 const errorMessageQuery = document.querySelector(".errormessage-query");
 const fieldset = document.querySelector("fieldset")
@@ -117,8 +116,10 @@ const handleClick = (e) => {
 
         firstname.classList.remove("incorrect");
         lastnameValue.classList.remove("incorrect");
+        emailInput.classList.remove("incorrect");
         message.classList.remove("incorrect");
         consent.classList.remove("incorrect");
+
         
     } else {
         messageSuccess.style.display = "none";
